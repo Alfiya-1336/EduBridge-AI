@@ -16,10 +16,34 @@ def normalize(value):
     return str(value or "").strip().casefold()
 
 
+def education_matches(required, actual):
+    required = normalize(required)
+    actual = normalize(actual)
+
+    if required == actual:
+        return True
+
+    higher_levels = {
+        "higher education",
+        "undergraduate",
+        "postgraduate",
+        "graduation",
+        "degree",
+        "diploma"
+    }
+
+    if required == "post matric":
+        return actual in higher_levels
+
+    if required == "higher education":
+        return actual in higher_levels
+
+    return False
+
+
 def match_scholarships(student):
 
     scholarships = load_scholarships()
-    print("Total scholarships loaded:", len(scholarships))
 
     results = {
         "matched": [],
@@ -60,7 +84,7 @@ def match_scholarships(student):
         missing = []
         verification = []
 
-        # State, category, gender and education level
+        # Basic eligibility conditions
         fields = [
             ("state", "state", "Domicile state"),
             ("category", "category", "Category"),
@@ -88,12 +112,16 @@ def match_scholarships(student):
                 normalize(x) for x in required.split("|")
             ]
 
-            if actual in allowed:
+            if actual in allowed or (
+                csv_field == "course"
+                and education_matches(required, actual)
+            ):
                 reasons.append(f"{label} matched")
+
             else:
                 failed.append(f"{label} does not match")
 
-        # Numeric eligibility rules
+        # Numeric eligibility conditions
         numeric_rules = [
             ("min_income", "income", "Income", "min"),
             ("max_income", "income", "Income", "max"),
@@ -101,6 +129,9 @@ def match_scholarships(student):
             ("min_year", "year", "Academic year", "min"),
             ("max_year", "year", "Academic year", "max")
         ]
+
+        numeric_passed = set()
+        numeric_failed = set()
 
         for csv_field, student_field, label, rule in numeric_rules:
 
@@ -121,15 +152,23 @@ def match_scholarships(student):
 
             if rule == "min" and value < limit:
                 failed.append(f"{label} below minimum")
+                numeric_failed.add(label)
 
             elif rule == "max" and value > limit:
                 failed.append(f"{label} exceeds maximum")
+                numeric_failed.add(label)
 
             else:
-                message = f"{label} condition matched"
+                numeric_passed.add(label)
 
-                if message not in reasons:
-                    reasons.append(message)
+        # Add successful numeric reasons only
+        # when no condition for that field failed
+        for label in ["Income", "Percentage", "Academic year"]:
+            if (
+                label in numeric_passed
+                and label not in numeric_failed
+            ):
+                reasons.append(f"{label} condition matched")
 
         # Additional official eligibility conditions
         extra = scheme.get("additional_criteria", "").strip()
@@ -137,7 +176,7 @@ def match_scholarships(student):
         if extra:
             verification.append(extra)
 
-        # Blank numeric criteria are not fully verified
+        # Unverified criteria
         if any(
             not scheme.get(field, "").strip()
             for field in [
@@ -151,6 +190,7 @@ def match_scholarships(student):
                 "Check remaining official eligibility rules"
             )
 
+        # Scholarship result
         result = {
             "scholarship_id": scheme["scholarship_id"],
             "name": scheme["name"],
@@ -183,10 +223,10 @@ def match_scholarships(student):
     return results
 
 
-# Test the scholarship matcher
-if __name__ == "__main__":
+# Automatic testing
+def run_tests():
 
-    student = {
+    base_student = {
         "course": "B.Sc. IT",
         "education_level": "Post Matric",
         "state": "Maharashtra",
@@ -195,22 +235,83 @@ if __name__ == "__main__":
         "income": 180000,
         "percentage": 82,
         "year": 2
-        }
+    }
 
-    result = match_scholarships(student)
+    tests = [
+        (
+            "OBC Student",
+            "OBC", 180000,
+            "MH003", "needs_verification"
+        ),
+        (
+            "SC Student",
+            "SC", 150000,
+            "MH001", "needs_verification"
+        ),
+        (
+            "SC Freeship",
+            "SC", 350000,
+            "MH002", "needs_verification"
+        ),
+        (
+            "High Income",
+            "OBC", 900000,
+            "MH003", "not_matched"
+        ),
+        (
+            "Missing Income",
+            "OBC", None,
+            "MH003", "missing_information"
+        ),
+        (
+            "Income Boundary",
+            "SC", 250000,
+            "MH001", "needs_verification"
+        )
+    ]
 
-    for group, scholarships in result.items():
+    passed = 0
 
-        print("\n" + "=" * 45)
-        print(group.upper())
-        print("=" * 45)
+    print("=" * 50)
+    print("EDUBRIDGE AI - SCHOLARSHIP MATCHER TESTING")
+    print("=" * 50)
 
-        for item in scholarships:
-            print("\nScholarship:", item["name"])
-            print("Status:", item["status"])
-            print("Benefit:", item["benefit"])
-            print("Reasons:", ", ".join(item["reasons"]))
-            print("Failed:", ", ".join(item["failed"]))
-            print("Missing:", ", ".join(item["missing"]))
-            print("Verify:", ", ".join(item["verification"]))
-            print("Apply:", item["official_url"])
+    print("Total scholarships loaded:", len(load_scholarships()))
+    print()
+
+    for name, category, income, sid, group in tests:
+
+        student = base_student.copy()
+        student["category"] = category
+        student["income"] = income
+
+        results = match_scholarships(student)
+
+        success = any(
+            item["scholarship_id"] == sid
+            for item in results[group]
+        )
+
+        if success:
+            print(name, "- PASS")
+            passed += 1
+
+        else:
+            print(name, "- FAIL")
+
+    print()
+    print("=" * 50)
+    print(f"Tests Passed: {passed}/{len(tests)}")
+    print("=" * 50)
+
+    if passed == len(tests):
+        print("ALL TESTS PASSED!")
+    else:
+        print("Some tests failed.")
+
+    return passed == len(tests)
+
+
+if __name__ == "__main__":
+    if not run_tests():
+        raise SystemExit(1)
