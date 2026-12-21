@@ -1,2 +1,12 @@
 .env
 node_modules/
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.env.*
+node_modules/
+__pycache__/
+.venv/
