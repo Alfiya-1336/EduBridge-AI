@@ -21,3 +21,16 @@ I contributed to the development and full-stack integration of the platform, inc
 **Role:** Scholarship Engine Developer, Full-Stack Integration Developer and UI Designer.
 
 **GitHub:** [riyayadav29](https://github.com/riyayadav29)
+
+## Team Contributions
+
+### AI Chatbot & Backend Integration — Alfiya
+
+- Developed the AI-powered student assistance chatbot for EduBridge AI.
+- Implemented topic-based fallback response handling for scholarship eligibility, benefits, application procedures, required documents and college admissions.
+- Added multilingual chatbot responses in English, Hindi and Marathi.
+- Integrated the Python chatbot functionality with the Node.js/Express backend using `bridge.py`.
+- Connected the chatbot interface with backend API routes for processing student questions.
+- Worked on AI-powered document question answering and retrieval-based response generation.
+
+**Technologies:** Python, JavaScript, Node.js, Express.js, Google Gemini API, HTML, CSS.
