@@ -1549,3 +1549,392 @@ footer p {
         font-size: 12px;
     }
 }
+/* =========================================
+   EDUBRIDGE AI - ROYAL PLUM & ROSE THEME
+========================================= */
+
+:root {
+    --primary: #701a75;
+    --secondary: #be185d;
+    --accent: #f472b6;
+    --dark: #3b0764;
+    --light: #fff1f5;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #fff1f5;
+    color: #35213e;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* NAVBAR */
+
+header,
+nav,
+.navbar {
+    background: linear-gradient(
+        120deg,
+        #3b0764,
+        #701a75,
+        #9d174d
+    );
+    color: white;
+}
+
+nav a,
+.navbar a {
+    color: white;
+    transition: 0.3s;
+}
+
+nav a:hover,
+.navbar a:hover {
+    color: #f9a8d4;
+}
+
+/* HERO SECTION */
+
+.hero {
+    background: linear-gradient(
+        135deg,
+        #3b0764 0%,
+        #701a75 50%,
+        #be185d 100%
+    );
+    color: white;
+    padding: 80px 30px;
+}
+
+.hero h1,
+.hero h2 {
+    color: white;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+.hero p {
+    color: #fce7f3;
+    line-height: 1.8;
+}
+
+/* SECTION HEADINGS */
+
+section h2 {
+    color: #701a75;
+    font-weight: 750;
+}
+
+section h3 {
+    color: #831843;
+}
+
+.hero h2,
+.hero h3 {
+    color: white;
+}
+
+/* CARDS */
+
+.service-card,
+.feature-card,
+.scholarship-card,
+.admission-card,
+.dashboard-card,
+.eb-panel {
+    background: #ffffff;
+    border: 1px solid #fbcfe8;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(112, 26, 117, 0.09);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.service-card:hover,
+.feature-card:hover,
+.scholarship-card:hover,
+.admission-card:hover,
+.dashboard-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 35px rgba(190, 24, 93, 0.18);
+}
+
+/* BUTTONS */
+
+button,
+.eb-button,
+.btn-primary,
+.primary-btn {
+    background: linear-gradient(
+        135deg,
+        #701a75,
+        #be185d
+    ) !important;
+
+    color: white !important;
+    border: none;
+    border-radius: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover,
+.eb-button:hover,
+.btn-primary:hover,
+.primary-btn:hover {
+    filter: brightness(1.12);
+    box-shadow: 0 6px 18px rgba(190, 24, 93, 0.25);
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: wait;
+}
+
+/* INPUT FIELDS */
+
+input:not([type="checkbox"]),
+textarea,
+select {
+    border: 1px solid #e9b4d5;
+    border-radius: 10px;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    outline: 2px solid #be185d;
+    outline-offset: 2px;
+}
+
+input[type="checkbox"] {
+    accent-color: #be185d;
+}
+
+/* SCHOLARSHIP AND STUDY RESULTS */
+
+.eb-result {
+    background: #fdf2f8 !important;
+    border: 1px solid #fbcfe8 !important;
+    border-radius: 14px;
+}
+
+.eb-task {
+    background: #fff1f5 !important;
+    border-radius: 10px;
+}
+
+.eb-panel h2 {
+    color: #701a75;
+}
+
+.eb-panel h3 {
+    color: #9d174d;
+}
+
+.eb-panel a {
+    color: #be185d;
+    font-weight: 600;
+}
+
+/* PROGRESS BAR */
+
+progress {
+    accent-color: #be185d;
+}
+
+/* DASHBOARD */
+
+#student-dashboard {
+    background: linear-gradient(
+        135deg,
+        #fdf2f8,
+        #fae8ff,
+        #fff1f2
+    );
+}
+
+#student-profile {
+    background: #fdf2f8;
+}
+
+/* ANALYTICS CHART */
+
+#ebWeeklyChart div[style*="background:#2563eb"] {
+    background: linear-gradient(
+        90deg,
+        #701a75,
+        #be185d,
+        #f472b6
+    ) !important;
+}
+
+/* FOOTER */
+
+footer {
+    background: linear-gradient(
+        135deg,
+        #3b0764,
+        #701a75
+    );
+    color: #fce7f3;
+}
+
+footer a {
+    color: #f9a8d4;
+}
+
+/* HOMEPAGE PHOTO */
+
+.edu-hero-photo {
+    display: block;
+    width: 100%;
+    max-width: 850px;
+    max-height: 420px;
+    object-fit: cover;
+    margin: 30px auto 0;
+    border-radius: 24px;
+    border: 3px solid #ffffff50;
+    box-shadow: 0 15px 40px #3b076450;
+}
+
+/* TEXT SELECTION */
+
+::selection {
+    background: #f9a8d4;
+    color: #3b0764;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .hero {
+        padding: 45px 18px;
+    }
+
+    .edu-hero-photo {
+        max-height: 260px;
+        border-radius: 14px;
+    }
+
+    .eb-panel {
+        padding: 18px;
+    }
+}
+/* ROYAL PLUM - TEXT VISIBILITY FIX */
+
+body {
+    color: #301539;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Dark background - white text */
+
+.hero,
+.hero h1,
+.hero h2,
+.hero h3,
+.hero p,
+.hero span {
+    color: #ffffff !important;
+}
+
+header,
+header a,
+header h1,
+header span,
+nav a,
+.navbar a {
+    color: #ffffff !important;
+}
+
+/* Light background - dark text */
+
+section:not(.hero) h2 {
+    color: #3b0764 !important;
+}
+
+section:not(.hero) h3 {
+    color: #701a75 !important;
+}
+
+section:not(.hero) p,
+.eb-panel p,
+.eb-panel label,
+.eb-result,
+.eb-task {
+    color: #301539 !important;
+}
+
+/* Form fields */
+
+input,
+textarea,
+select {
+    background-color: #ffffff !important;
+    color: #301539 !important;
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: #756479 !important;
+    opacity: 1;
+}
+
+/* Buttons */
+
+button,
+.eb-button,
+.btn-primary,
+.primary-btn {
+    color: #ffffff !important;
+}
+
+/* Footer */
+
+footer,
+footer p,
+footer h2,
+footer h3,
+footer a {
+    color: #ffffff !important;
+}
+/* EduBridge AI Brand Color Fix */
+
+.logo,
+.logo a,
+.logo span,
+.logo h1,
+.brand,
+.brand-name,
+.navbar-brand,
+.navbar-brand span {
+    color: #ffffff !important;
+    background: none !important;
+    -webkit-text-fill-color: #ffffff !important;
+}
+
+.logo span:last-child,
+.navbar-brand span:last-child {
+    color: #f9a8d4 !important;
+    -webkit-text-fill-color: #f9a8d4 !important;
+}
+.edu-hero-photo {
+    display: block;
+    width: 100%;
+    max-width: 650px;
+    height: auto;
+    margin: 30px auto;
+    border-radius: 24px;
+    border: 3px solid #f9a8d4;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.25);
+    transition: transform 0.3s ease;
+}
+
+.edu-hero-photo:hover {
+    transform: scale(1.02);
+}
