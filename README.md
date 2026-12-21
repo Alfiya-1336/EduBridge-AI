@@ -1,5 +1,6 @@
 # EduBridge-AI
 AI Powered Inclusive Education and Student System
+## Team Contributions
 ## My Contributions – Riya Yadav
 
 EduBridge AI is a collaborative hackathon project.
@@ -22,7 +23,6 @@ I contributed to the development and full-stack integration of the platform, inc
 
 **GitHub:** [riyayadav29](https://github.com/riyayadav29)
 
-## Team Contributions
 
 ### AI Chatbot & Backend Integration — Alfiya
 
