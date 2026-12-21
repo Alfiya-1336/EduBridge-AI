@@ -1,0 +1,1940 @@
+
+/* =====================================
+   EDUBRIDGE AI - MAIN STYLESHEET
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f7f9fd;
+    color: #172b4d;
+    line-height: 1.6;
+}
+
+/* NAVIGATION */
+
+.navbar {
+    width: 100%;
+    min-height: 82px;
+    padding: 18px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #ffffff;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.05);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 800;
+    color: #102b57;
+}
+
+.logo span,
+footer h3 span {
+    color: #3478ed;
+}
+
+.navbar nav {
+    display: flex;
+    gap: 32px;
+}
+
+.navbar nav a {
+    text-decoration: none;
+    color: #42516b;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.navbar nav a:hover {
+    color: #3478ed;
+}
+
+.nav-button {
+    background: #2869dc;
+    color: white;
+    padding: 11px 23px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-button:hover,
+.primary-button:hover {
+    background: #174ba9;
+    transform: translateY(-2px);
+}
+
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 590px;
+    padding: 80px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 55px;
+    background: linear-gradient(120deg, #edf4ff, #ffffff);
+}
+
+.hero-content {
+    flex: 1;
+    max-width: 610px;
+}
+
+.hero-tag {
+    color: #3478ed;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 5vw, 57px);
+    line-height: 1.2;
+    color: #102b57;
+    font-weight: 800;
+}
+
+.hero h1 span {
+    color: #3478ed;
+}
+
+.hero-description {
+    color: #64748b;
+    font-size: 16px;
+    margin: 24px 0 30px;
+    max-width: 540px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.primary-button,
+.secondary-button {
+    display: inline-block;
+    padding: 13px 24px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.primary-button {
+    background: #2869dc;
+    color: white;
+}
+
+.secondary-button {
+    border: 1px solid #2869dc;
+    color: #2869dc;
+    background: white;
+}
+
+.secondary-button:hover {
+    background: #edf4ff;
+}
+
+.hero-image {
+    flex: 1;
+    max-width: 520px;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 390px;
+    object-fit: cover;
+    border-radius: 22px;
+    box-shadow: 0 20px 45px rgba(30, 64, 120, 0.15);
+}
+
+
+/* SERVICES SECTION */
+
+.services {
+    padding: 85px 7%;
+    background: #ffffff;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 48px;
+}
+
+.section-heading p,
+.assistant p,
+.about > p {
+    color: #3478ed;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.section-heading h2 {
+    font-size: 36px;
+    color: #102b57;
+    margin: 10px 0;
+}
+
+.section-heading span {
+    color: #718096;
+    font-size: 15px;
+}
+
+.service-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.service-card {
+    background: #ffffff;
+    padding: 30px 25px;
+    border: 1px solid #e7edf7;
+    border-radius: 15px;
+    box-shadow: 0 7px 25px rgba(30, 64, 120, 0.05);
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 15px 30px rgba(30, 64, 120, 0.11);
+    border-color: #b8d0fa;
+}
+
+.service-icon {
+    width: 55px;
+    height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #edf4ff;
+    border-radius: 13px;
+    font-size: 27px;
+    margin-bottom: 20px;
+}
+
+.service-card h3 {
+    color: #17345f;
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+.service-card p {
+    color: #718096;
+    font-size: 14px;
+    min-height: 68px;
+    margin-bottom: 18px;
+}
+
+.service-card a {
+    color: #2869dc;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+
+/* AI ASSISTANT SECTION */
+
+.assistant {
+    margin: 75px 7%;
+    padding: 55px;
+    background: linear-gradient(120deg, #102b57, #2869dc);
+    color: white;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.assistant p {
+    color: #b9d3ff;
+}
+
+.assistant h2 {
+    font-size: 30px;
+    margin: 12px 0;
+}
+
+.assistant span {
+    color: #dce8ff;
+    font-size: 14px;
+    display: block;
+    max-width: 600px;
+}
+
+.assistant .primary-button {
+    background: white;
+    color: #2059bd;
+    white-space: nowrap;
+}
+
+
+/* ABOUT SECTION */
+
+.about {
+    text-align: center;
+    padding: 65px 12% 90px;
+}
+
+.about h2 {
+    color: #102b57;
+    font-size: 34px;
+    max-width: 750px;
+    margin: 15px auto;
+    line-height: 1.3;
+}
+
+.about span {
+    display: block;
+    max-width: 750px;
+    margin: auto;
+    color: #718096;
+    font-size: 15px;
+}
+
+
+/* FOOTER */
+
+footer {
+    background: #10213f;
+    color: white;
+    text-align: center;
+    padding: 42px 20px;
+}
+
+footer h3 {
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+footer p {
+    color: #c3d0e5;
+    font-size: 14px;
+}
+
+.copyright {
+    margin-top: 22px;
+    padding-top: 18px;
+    border-top: 1px solid #344665;
+    font-size: 12px;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+
+    .navbar {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .navbar nav {
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-content {
+        max-width: 100%;
+    }
+
+    .hero-description {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-image {
+        width: 100%;
+    }
+
+    .service-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .assistant {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .navbar {
+        justify-content: center;
+        padding: 18px 5%;
+    }
+
+    .navbar nav {
+        justify-content: center;
+    }
+
+    .nav-button {
+        display: none;
+    }
+
+    .hero {
+        padding: 55px 6%;
+    }
+
+    .hero-image img {
+        height: 260px;
+    }
+
+    .service-container {
+        grid-template-columns: 1fr;
+    }
+
+    .services {
+        padding: 60px 6%;
+    }
+
+    .section-heading h2 {
+        font-size: 28px;
+    }
+
+    .assistant {
+        margin: 45px 5%;
+        padding: 35px 22px;
+    }
+
+    .assistant h2,
+    .about h2 {
+        font-size: 27px;
+    }
+
+    .about {
+        padding: 45px 7%;
+    }
+}
+
+/* =====================================
+   SCHOLARSHIP FINDER
+===================================== */
+
+.scholarship-section {
+    padding: 85px 7%;
+    background: #f3f7ff;
+}
+
+.scholarship-search {
+    max-width: 950px;
+    margin: 0 auto 40px;
+    display: flex;
+    gap: 15px;
+    padding: 20px;
+    background: white;
+    border-radius: 14px;
+    box-shadow: 0 5px 20px rgba(30, 64, 120, 0.06);
+}
+
+.scholarship-search input,
+.scholarship-search select {
+    flex: 1;
+    min-width: 0;
+    padding: 14px;
+    border: 1px solid #dce5f3;
+    border-radius: 8px;
+    outline: none;
+    font-size: 14px;
+    background: #fff;
+    color: #334155;
+}
+
+.scholarship-search input:focus,
+.scholarship-search select:focus {
+    border-color: #3478ed;
+    box-shadow: 0 0 0 3px rgba(52, 120, 237, 0.1);
+}
+
+.scholarship-search button {
+    padding: 13px 27px;
+    border: none;
+    border-radius: 8px;
+    background: #2869dc;
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.scholarship-search button:hover {
+    background: #174ba9;
+}
+
+.scholarship-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.scholarship-card {
+    position: relative;
+    background: white;
+    padding: 28px;
+    border: 1px solid #e4eaf4;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(30, 64, 120, 0.05);
+    transition: 0.3s;
+}
+
+.scholarship-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 14px 30px rgba(30, 64, 120, 0.1);
+}
+
+.demo-label {
+    display: inline-block;
+    padding: 5px 10px;
+    margin-bottom: 17px;
+    border-radius: 5px;
+    background: #fff4db;
+    color: #996500;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.scholarship-card h3 {
+    color: #17345f;
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+.scholarship-card p {
+    color: #718096;
+    font-size: 14px;
+    line-height: 1.7;
+    min-height: 72px;
+}
+
+.scholarship-info {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 20px 0;
+    padding: 15px 0;
+    border-top: 1px solid #edf0f5;
+    border-bottom: 1px solid #edf0f5;
+}
+
+.scholarship-info span {
+    font-size: 12px;
+    color: #64748b;
+}
+
+.scholarship-details {
+    width: 100%;
+    padding: 12px;
+    background: #edf4ff;
+    color: #2869dc;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.scholarship-details:hover {
+    background: #2869dc;
+    color: white;
+}
+
+.no-results {
+    text-align: center;
+    color: #718096;
+    padding: 30px;
+}
+
+.demo-notice {
+    margin-top: 25px;
+    text-align: center;
+    color: #8a6a28;
+    font-size: 12px;
+}
+
+/* SCHOLARSHIP RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+
+    .scholarship-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .scholarship-section {
+        padding: 60px 6%;
+    }
+
+    .scholarship-search {
+        flex-direction: column;
+    }
+
+    .scholarship-search input,
+    .scholarship-search select,
+    .scholarship-search button {
+        width: 100%;
+    }
+
+    .scholarship-container {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+/* =====================================
+   COLLEGE ADMISSION GUIDE
+===================================== */
+
+.admission-section {
+    padding: 85px 7%;
+    background: #ffffff;
+}
+
+.admission-search {
+    max-width: 850px;
+    margin: 0 auto 40px;
+    display: flex;
+    gap: 15px;
+    padding: 20px;
+    background: #f7f9fd;
+    border: 1px solid #e7edf7;
+    border-radius: 14px;
+}
+
+.admission-search input,
+.admission-search select {
+    flex: 1;
+    min-width: 0;
+    padding: 14px;
+    border: 1px solid #dce5f3;
+    border-radius: 8px;
+    background: white;
+    outline: none;
+    font-size: 14px;
+}
+
+.admission-search input:focus,
+.admission-search select:focus {
+    border-color: #3478ed;
+    box-shadow: 0 0 0 3px rgba(52, 120, 237, 0.1);
+}
+
+.admission-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.admission-card {
+    padding: 28px;
+    background: #ffffff;
+    border: 1px solid #e4eaf4;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(30, 64, 120, 0.05);
+    transition: 0.3s;
+}
+
+.admission-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 14px 30px rgba(30, 64, 120, 0.1);
+}
+
+.admission-icon {
+    width: 55px;
+    height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #edf4ff;
+    border-radius: 13px;
+    font-size: 27px;
+    margin-bottom: 18px;
+}
+
+.admission-card h3 {
+    color: #17345f;
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+.admission-card p {
+    color: #718096;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 18px;
+}
+
+.admission-card ul {
+    padding-left: 20px;
+    margin-bottom: 22px;
+}
+
+.admission-card ul li {
+    color: #64748b;
+    font-size: 13px;
+    margin-bottom: 10px;
+    line-height: 1.5;
+}
+
+.admission-details {
+    width: 100%;
+    padding: 12px;
+    background: #edf4ff;
+    color: #2869dc;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.admission-details:hover {
+    background: #2869dc;
+    color: white;
+}
+
+
+/* DOCUMENT CHECKLIST */
+
+.document-section {
+    margin-top: 75px;
+    padding: 40px;
+    background: #f3f7ff;
+    border-radius: 18px;
+}
+
+.document-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.document-heading p {
+    color: #3478ed;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.document-heading h2 {
+    color: #102b57;
+    font-size: 29px;
+    margin: 10px 0;
+}
+
+.document-heading span {
+    color: #718096;
+    font-size: 14px;
+}
+
+.document-checklist {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.document-checklist label {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 16px;
+    background: white;
+    border: 1px solid #e5ebf5;
+    border-radius: 9px;
+    color: #42516b;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.document-checklist label:hover {
+    border-color: #3478ed;
+}
+
+.document-checklist input {
+    width: 17px;
+    height: 17px;
+    accent-color: #2869dc;
+    cursor: pointer;
+}
+
+.document-note {
+    margin-top: 25px;
+    text-align: center;
+    color: #8a6a28;
+    font-size: 12px;
+}
+
+
+/* ADMISSION RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+
+    .admission-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .admission-section {
+        padding: 60px 6%;
+    }
+
+    .admission-search {
+        flex-direction: column;
+    }
+
+    .admission-search input,
+    .admission-search select {
+        width: 100%;
+    }
+
+    .admission-container {
+        grid-template-columns: 1fr;
+    }
+
+    .document-section {
+        padding: 25px 18px;
+    }
+
+    .document-checklist {
+        grid-template-columns: 1fr;
+    }
+
+    .document-heading h2 {
+        font-size: 24px;
+    }
+
+}
+
+/* DOCUMENT CHECKLIST PROGRESS */
+
+.document-progress {
+    text-align: center;
+    margin-top: 20px;
+    color: #2869dc;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+/* =====================================
+   AI NOTICE SIMPLIFIER
+===================================== */
+
+.notice-section {
+    padding: 85px 7%;
+    background: #f3f7ff;
+}
+
+.notice-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.notice-input-card,
+.notice-output-card {
+    padding: 30px;
+    background: #ffffff;
+    border: 1px solid #e3eaf5;
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(30, 64, 120, 0.06);
+}
+
+.notice-card-heading {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.notice-icon {
+    width: 52px;
+    height: 52px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #edf4ff;
+    border-radius: 12px;
+    font-size: 25px;
+}
+
+.notice-card-heading h3 {
+    color: #17345f;
+    font-size: 19px;
+}
+
+.notice-card-heading p {
+    color: #8793a5;
+    font-size: 12px;
+    margin-top: 4px;
+}
+
+#noticeInput {
+    width: 100%;
+    min-height: 230px;
+    padding: 18px;
+    resize: vertical;
+    border: 1px solid #dce5f3;
+    border-radius: 10px;
+    outline: none;
+    font-size: 14px;
+    line-height: 1.7;
+    color: #334155;
+    background: #fbfcff;
+}
+
+#noticeInput:focus {
+    border-color: #3478ed;
+    box-shadow: 0 0 0 3px rgba(52, 120, 237, 0.1);
+}
+
+.notice-controls {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    gap: 15px;
+    margin-top: 22px;
+}
+
+.language-control {
+    flex: 1;
+}
+
+.language-control label {
+    display: block;
+    color: #42516b;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.language-control select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #dce5f3;
+    border-radius: 8px;
+    background: white;
+    outline: none;
+    color: #334155;
+}
+
+#simplifyNoticeBtn {
+    padding: 13px 20px;
+    border: none;
+    border-radius: 8px;
+    background: #2869dc;
+    color: white;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#simplifyNoticeBtn:hover {
+    background: #174ba9;
+}
+
+#simplifyNoticeBtn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.notice-output {
+    min-height: 340px;
+    padding: 20px;
+    background: #f8faff;
+    border: 1px dashed #cbdaf2;
+    border-radius: 10px;
+}
+
+.notice-placeholder {
+    min-height: 290px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.notice-placeholder span {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.notice-placeholder h3 {
+    color: #42516b;
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+
+.notice-placeholder p {
+    color: #8793a5;
+    font-size: 13px;
+    max-width: 280px;
+}
+
+.notice-error {
+    color: #dc3545;
+    font-size: 13px;
+    margin-top: 15px;
+}
+
+.notice-disclaimer {
+    text-align: center;
+    color: #8a6a28;
+    font-size: 12px;
+    margin-top: 25px;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 850px) {
+
+    .notice-wrapper {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .notice-section {
+        padding: 60px 6%;
+    }
+
+    .notice-input-card,
+    .notice-output-card {
+        padding: 20px;
+    }
+
+    .notice-controls {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    #simplifyNoticeBtn {
+        width: 100%;
+    }
+
+}
+
+/* =====================================
+   EDUBRIDGE AI - NOTICE OUTPUT DESIGN
+===================================== */
+
+.notice-output {
+    margin-top: 25px;
+    padding: 25px;
+    background: #ffffff;
+    border: 1px solid #e5eaf2;
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(30, 60, 100, 0.06);
+    line-height: 1.7;
+    color: #263449;
+    overflow-wrap: anywhere;
+}
+
+.notice-placeholder {
+    text-align: center;
+    padding: 35px 15px;
+}
+
+.notice-placeholder-icon {
+    font-size: 42px;
+    margin-bottom: 12px;
+}
+
+.notice-placeholder h3 {
+    color: #172b4d;
+    margin-bottom: 10px;
+}
+
+.notice-placeholder p {
+    color: #64748b;
+}
+
+.notice-placeholder-tip {
+    display: inline-block;
+    margin-top: 18px;
+    padding: 12px 18px;
+    background: #f0f6ff;
+    border-radius: 10px;
+    color: #315b91;
+    font-size: 14px;
+}
+
+/* AI response text */
+
+.notice-output h2,
+.notice-output h3 {
+    color: #173b70;
+    margin: 18px 0 10px;
+}
+
+.notice-output p {
+    margin: 8px 0;
+}
+
+.notice-output ul,
+.notice-output ol {
+    padding-left: 24px;
+    margin: 10px 0;
+}
+
+.notice-output li {
+    margin-bottom: 8px;
+}
+
+@media (max-width: 600px) {
+    .notice-output {
+        padding: 16px;
+        margin-top: 18px;
+    }
+
+    .notice-placeholder {
+        padding: 25px 8px;
+    }
+}
+
+/* =====================================
+   EDUBRIDGE AI - STUDENT DASHBOARD
+===================================== */
+
+.student-dashboard {
+    padding: 70px 8%;
+    background: #f4f7fc;
+}
+
+.dashboard-container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 35px;
+}
+
+.dashboard-label {
+    color: #3974c6;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.dashboard-header h2 {
+    color: #173b70;
+    font-size: 30px;
+    margin: 12px 0;
+}
+
+.dashboard-header p {
+    color: #64748b;
+}
+
+.dashboard-avatar {
+    font-size: 55px;
+    background: #e3edff;
+    padding: 18px;
+    border-radius: 50%;
+}
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.dashboard-card {
+    background: #ffffff;
+    padding: 28px;
+    border: 1px solid #e5eaf2;
+    border-radius: 16px;
+    box-shadow: 0 6px 20px rgba(30, 60, 100, 0.05);
+}
+
+.dashboard-icon {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.dashboard-card h3 {
+    color: #173b70;
+    margin-bottom: 10px;
+}
+
+.dashboard-card p {
+    color: #64748b;
+    line-height: 1.6;
+    margin-bottom: 18px;
+}
+
+.dashboard-card a {
+    color: #3974c6;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.dashboard-card a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 650px) {
+    .student-dashboard {
+        padding: 45px 6%;
+    }
+
+    .dashboard-header h2 {
+        font-size: 23px;
+    }
+
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .dashboard-avatar {
+        font-size: 35px;
+        padding: 12px;
+    }
+}
+
+/* =====================================
+   EDUBRIDGE AI - STUDENT PROFILE
+===================================== */
+
+.student-profile {
+    padding: 65px 8%;
+    background: #ffffff;
+}
+
+.profile-container {
+    max-width: 950px;
+    margin: auto;
+    padding: 35px;
+    background: #f7f9fd;
+    border: 1px solid #e5eaf2;
+    border-radius: 18px;
+}
+
+.profile-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.profile-heading span {
+    color: #3974c6;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.profile-heading h2 {
+    color: #173b70;
+    font-size: 28px;
+    margin: 12px 0;
+}
+
+.profile-heading p {
+    color: #64748b;
+}
+
+.profile-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.profile-field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.profile-field label {
+    color: #263449;
+    font-weight: 600;
+}
+
+.profile-field input,
+.profile-field select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #d7dfeb;
+    border-radius: 9px;
+    background: #ffffff;
+    font-size: 14px;
+    outline: none;
+    box-sizing: border-box;
+}
+
+.profile-field input:focus,
+.profile-field select:focus {
+    border-color: #3974c6;
+    box-shadow: 0 0 0 3px rgba(57, 116, 198, 0.1);
+}
+
+.full-width {
+    grid-column: 1 / -1;
+}
+
+.profile-save-btn {
+    display: block;
+    margin: 25px auto 0;
+    padding: 13px 35px;
+    background: #3974c6;
+    color: white;
+    border: none;
+    border-radius: 9px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.profile-save-btn:hover {
+    background: #24599f;
+}
+
+.profile-message {
+    text-align: center;
+    margin-top: 15px;
+    color: #218653;
+    font-weight: 600;
+}
+
+@media (max-width: 650px) {
+    .student-profile {
+        padding: 40px 5%;
+    }
+
+    .profile-container {
+        padding: 22px;
+    }
+
+    .profile-form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .profile-heading h2 {
+        font-size: 23px;
+    }
+
+    .full-width {
+        grid-column: auto;
+    }
+}
+
+/* =====================================
+   EDUBRIDGE AI - CHATBOT DESIGN
+===================================== */
+
+.assistant {
+    padding: 70px 8%;
+    background: #f0f5fc;
+    text-align: center;
+}
+
+.assistant-heading p {
+    color: #3974c6;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.assistant-heading h2 {
+    color: #173b70;
+    font-size: 30px;
+    margin: 12px 0;
+}
+
+.assistant-heading span {
+    color: #64748b;
+    line-height: 1.7;
+}
+
+.chat-container {
+    max-width: 750px;
+    margin: 35px auto 0;
+    background: #ffffff;
+    border-radius: 18px;
+    overflow: hidden;
+    border: 1px solid #e1e8f2;
+    box-shadow: 0 10px 30px rgba(30, 60, 100, 0.08);
+    text-align: left;
+}
+
+.chat-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 20px;
+    background: #173b70;
+    color: white;
+}
+
+.chat-avatar {
+    font-size: 30px;
+    background: rgba(255,255,255,0.15);
+    padding: 10px;
+    border-radius: 50%;
+}
+
+.chat-header h3 {
+    margin: 0 0 5px;
+}
+
+.chat-header span {
+    color: #d5e4fa;
+    font-size: 13px;
+}
+
+.chat-messages {
+    height: 350px;
+    overflow-y: auto;
+    padding: 22px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    background: #f8faff;
+}
+
+.chat-message {
+    max-width: 80%;
+    padding: 13px 16px;
+    border-radius: 13px;
+    line-height: 1.6;
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+.bot-message {
+    background: #e7effb;
+    color: #243b5a;
+    align-self: flex-start;
+}
+
+.user-message {
+    background: #3974c6;
+    color: white;
+    align-self: flex-end;
+}
+
+.chat-input-area {
+    display: flex;
+    gap: 10px;
+    padding: 18px;
+    border-top: 1px solid #e5eaf2;
+}
+
+.chat-input-area input {
+    flex: 1;
+    min-width: 0;
+    padding: 13px;
+    border: 1px solid #d7dfeb;
+    border-radius: 9px;
+    outline: none;
+}
+
+.chat-input-area input:focus {
+    border-color: #3974c6;
+}
+
+.chat-input-area button {
+    padding: 12px 22px;
+    background: #3974c6;
+    color: white;
+    border: none;
+    border-radius: 9px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.chat-input-area button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+@media (max-width: 600px) {
+    .assistant {
+        padding: 45px 5%;
+    }
+
+    .assistant-heading h2 {
+        font-size: 24px;
+    }
+
+    .chat-messages {
+        height: 320px;
+        padding: 15px;
+    }
+
+    .chat-input-area {
+        padding: 12px;
+    }
+
+    .chat-input-area button {
+        padding: 10px 14px;
+    }
+}
+
+/* =====================================
+   EDUBRIDGE AI - LANGUAGE SELECTOR
+===================================== */
+
+.language-selector {
+    padding: 10px 14px;
+    border: 1px solid #d7dfeb;
+    border-radius: 8px;
+    background: #ffffff;
+    color: #173b70;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    outline: none;
+}
+
+.language-selector:focus {
+    border-color: #3974c6;
+    box-shadow: 0 0 0 3px rgba(57, 116, 198, 0.1);
+}
+
+@media (max-width: 600px) {
+    .language-selector {
+        padding: 8px;
+        font-size: 12px;
+    }
+}
+/* =========================================
+   EDUBRIDGE AI - ROYAL PLUM & ROSE THEME
+========================================= */
+
+:root {
+    --primary: #701a75;
+    --secondary: #be185d;
+    --accent: #f472b6;
+    --dark: #3b0764;
+    --light: #fff1f5;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #fff1f5;
+    color: #35213e;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* NAVBAR */
+
+header,
+nav,
+.navbar {
+    background: linear-gradient(
+        120deg,
+        #3b0764,
+        #701a75,
+        #9d174d
+    );
+    color: white;
+}
+
+nav a,
+.navbar a {
+    color: white;
+    transition: 0.3s;
+}
+
+nav a:hover,
+.navbar a:hover {
+    color: #f9a8d4;
+}
+
+/* HERO SECTION */
+
+.hero {
+    background: linear-gradient(
+        135deg,
+        #3b0764 0%,
+        #701a75 50%,
+        #be185d 100%
+    );
+    color: white;
+    padding: 80px 30px;
+}
+
+.hero h1,
+.hero h2 {
+    color: white;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+.hero p {
+    color: #fce7f3;
+    line-height: 1.8;
+}
+
+/* SECTION HEADINGS */
+
+section h2 {
+    color: #701a75;
+    font-weight: 750;
+}
+
+section h3 {
+    color: #831843;
+}
+
+.hero h2,
+.hero h3 {
+    color: white;
+}
+
+/* CARDS */
+
+.service-card,
+.feature-card,
+.scholarship-card,
+.admission-card,
+.dashboard-card,
+.eb-panel {
+    background: #ffffff;
+    border: 1px solid #fbcfe8;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(112, 26, 117, 0.09);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.service-card:hover,
+.feature-card:hover,
+.scholarship-card:hover,
+.admission-card:hover,
+.dashboard-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 35px rgba(190, 24, 93, 0.18);
+}
+
+/* BUTTONS */
+
+button,
+.eb-button,
+.btn-primary,
+.primary-btn {
+    background: linear-gradient(
+        135deg,
+        #701a75,
+        #be185d
+    ) !important;
+
+    color: white !important;
+    border: none;
+    border-radius: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover,
+.eb-button:hover,
+.btn-primary:hover,
+.primary-btn:hover {
+    filter: brightness(1.12);
+    box-shadow: 0 6px 18px rgba(190, 24, 93, 0.25);
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: wait;
+}
+
+/* INPUT FIELDS */
+
+input:not([type="checkbox"]),
+textarea,
+select {
+    border: 1px solid #e9b4d5;
+    border-radius: 10px;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    outline: 2px solid #be185d;
+    outline-offset: 2px;
+}
+
+input[type="checkbox"] {
+    accent-color: #be185d;
+}
+
+/* SCHOLARSHIP AND STUDY RESULTS */
+
+.eb-result {
+    background: #fdf2f8 !important;
+    border: 1px solid #fbcfe8 !important;
+    border-radius: 14px;
+}
+
+.eb-task {
+    background: #fff1f5 !important;
+    border-radius: 10px;
+}
+
+.eb-panel h2 {
+    color: #701a75;
+}
+
+.eb-panel h3 {
+    color: #9d174d;
+}
+
+.eb-panel a {
+    color: #be185d;
+    font-weight: 600;
+}
+
+/* PROGRESS BAR */
+
+progress {
+    accent-color: #be185d;
+}
+
+/* DASHBOARD */
+
+#student-dashboard {
+    background: linear-gradient(
+        135deg,
+        #fdf2f8,
+        #fae8ff,
+        #fff1f2
+    );
+}
+
+#student-profile {
+    background: #fdf2f8;
+}
+
+/* ANALYTICS CHART */
+
+#ebWeeklyChart div[style*="background:#2563eb"] {
+    background: linear-gradient(
+        90deg,
+        #701a75,
+        #be185d,
+        #f472b6
+    ) !important;
+}
+
+/* FOOTER */
+
+footer {
+    background: linear-gradient(
+        135deg,
+        #3b0764,
+        #701a75
+    );
+    color: #fce7f3;
+}
+
+footer a {
+    color: #f9a8d4;
+}
+
+/* HOMEPAGE PHOTO */
+
+.edu-hero-photo {
+    display: block;
+    width: 100%;
+    max-width: 850px;
+    max-height: 420px;
+    object-fit: cover;
+    margin: 30px auto 0;
+    border-radius: 24px;
+    border: 3px solid #ffffff50;
+    box-shadow: 0 15px 40px #3b076450;
+}
+
+/* TEXT SELECTION */
+
+::selection {
+    background: #f9a8d4;
+    color: #3b0764;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .hero {
+        padding: 45px 18px;
+    }
+
+    .edu-hero-photo {
+        max-height: 260px;
+        border-radius: 14px;
+    }
+
+    .eb-panel {
+        padding: 18px;
+    }
+}
+/* ROYAL PLUM - TEXT VISIBILITY FIX */
+
+body {
+    color: #301539;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Dark background - white text */
+
+.hero,
+.hero h1,
+.hero h2,
+.hero h3,
+.hero p,
+.hero span {
+    color: #ffffff !important;
+}
+
+header,
+header a,
+header h1,
+header span,
+nav a,
+.navbar a {
+    color: #ffffff !important;
+}
+
+/* Light background - dark text */
+
+section:not(.hero) h2 {
+    color: #3b0764 !important;
+}
+
+section:not(.hero) h3 {
+    color: #701a75 !important;
+}
+
+section:not(.hero) p,
+.eb-panel p,
+.eb-panel label,
+.eb-result,
+.eb-task {
+    color: #301539 !important;
+}
+
+/* Form fields */
+
+input,
+textarea,
+select {
+    background-color: #ffffff !important;
+    color: #301539 !important;
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: #756479 !important;
+    opacity: 1;
+}
+
+/* Buttons */
+
+button,
+.eb-button,
+.btn-primary,
+.primary-btn {
+    color: #ffffff !important;
+}
+
+/* Footer */
+
+footer,
+footer p,
+footer h2,
+footer h3,
+footer a {
+    color: #ffffff !important;
+}
+/* EduBridge AI Brand Color Fix */
+
+.logo,
+.logo a,
+.logo span,
+.logo h1,
+.brand,
+.brand-name,
+.navbar-brand,
+.navbar-brand span {
+    color: #ffffff !important;
+    background: none !important;
+    -webkit-text-fill-color: #ffffff !important;
+}
+
+.logo span:last-child,
+.navbar-brand span:last-child {
+    color: #f9a8d4 !important;
+    -webkit-text-fill-color: #f9a8d4 !important;
+}
+.edu-hero-photo {
+    display: block;
+    width: 100%;
+    max-width: 650px;
+    height: auto;
+    margin: 30px auto;
+    border-radius: 24px;
+    border: 3px solid #f9a8d4;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.25);
+    transition: transform 0.3s ease;
+}
+
+.edu-hero-photo:hover {
+    transform: scale(1.02);
+}

@@ -1,0 +1,812 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduBridge AI | Education for Everyone</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    
+<!-- NAVIGATION BAR -->
+<header class="navbar">
+    <div class="logo">
+        EduBridge <span>AI</span>
+    </div>
+
+    
+<nav>
+    <a href="#home" data-translate="home">Home</a>
+    <a href="#services" data-translate="services">Services</a>
+    <a href="#scholarships" data-translate="scholarships">Scholarships</a>
+    <a href="#student-dashboard" data-translate="dashboard">Dashboard</a>
+    <a href="#about" data-translate="about">About Us</a>
+</nav>
+
+
+<select id="languageSelector" class="language-selector">
+    <option value="en">English</option>
+    <option value="hi">हिन्दी</option>
+    <option value="mr">मराठी</option>
+</select>
+
+    
+<a href="#assistant" class="nav-button" data-translate="assistant">
+    AI Assistant
+</a>
+
+</header>
+
+
+
+   
+<!-- HERO SECTION -->
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <p class="hero-tag" data-translate="heroTag">
+            YOUR FUTURE, OUR PRIORITY
+        </p>
+
+        <h1>
+            <span data-translate="heroTitle">Bridging the Gap Between</span>
+            <span data-translate="heroSubtitle">Students & Opportunities</span>
+        </h1>
+
+        <p class="hero-description" data-translate="heroDescription">
+            Discover scholarships, understand college admissions,
+            simplify educational notices and explore opportunities
+            with the power of Artificial Intelligence.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#services" class="primary-button" data-translate="exploreServices">
+                Explore Services
+            </a>
+
+            <a href="#assistant" class="secondary-button" data-translate="askAssistant">
+                Ask AI Assistant
+            </a>
+        </div>
+
+    </div>
+
+    <div class="hero-image">
+    
+    </div>
+<img
+    src="images/students.png"
+    alt="Inclusive education and student learning"
+    class="edu-hero-photo"
+>
+>
+</section>
+
+
+    
+<!-- SERVICES SECTION -->
+<section class="services" id="services">
+
+    <div class="section-heading">
+        <p data-translate="servicesTag">WHAT WE OFFER</p>
+        <h2 data-translate="servicesTitle">Everything Students Need</h2>
+        <span data-translate="servicesDescription">
+            One platform to make your educational journey easier.
+        </span>
+    </div>
+
+    <div class="service-container">
+
+        <div class="service-card" id="scholarships">
+            <div class="service-icon">🎓</div>
+            <h3 data-translate="serviceScholarships">Scholarships</h3>
+            <p data-translate="serviceScholarshipsDesc">
+                Discover scholarships, eligibility criteria and financial assistance opportunities.
+            </p>
+            <a href="#" data-translate="exploreMore">Explore More →</a>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">🏫</div>
+            <h3 data-translate="serviceAdmissions">College Admissions</h3>
+            <p data-translate="serviceAdmissionsDesc">
+                Understand admission procedures, important dates and application requirements.
+            </p>
+            <a href="#" data-translate="exploreMore">Explore More →</a>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">📄</div>
+            <h3 data-translate="serviceNotice">Notice Simplifier</h3>
+            <p data-translate="serviceNoticeDesc">
+                Convert complicated educational notices into simple and understandable language.
+            </p>
+            <a href="#" data-translate="simplifyNotice">Simplify Notice →</a>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">📋</div>
+            <h3 data-translate="serviceDocuments">Document Guide</h3>
+            <p data-translate="serviceDocumentsDesc">
+                Find out which documents are required for admissions and scholarships.
+            </p>
+            <a href="#" data-translate="viewDocuments">View Documents →</a>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">🤖</div>
+            <h3 data-translate="serviceAssistant">AI Student Assistant</h3>
+            <p data-translate="serviceAssistantDesc">
+                Get assistance with educational questions using Artificial Intelligence.
+            </p>
+            <a href="#assistant" data-translate="askAI">Ask AI →</a>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">🌍</div>
+            <h3 data-translate="serviceMultilingual">Multilingual Support</h3>
+            <p data-translate="serviceMultilingualDesc">
+                Make educational information accessible through easy-to-understand languages.
+            </p>
+            <a href="#" data-translate="learnMore">Learn More →</a>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- SCHOLARSHIP FINDER SECTION -->
+
+<section class="scholarship-section" id="scholarship-finder">
+
+    <div class="section-heading">
+        <p>FUND YOUR FUTURE</p>
+        <h2>Find the Right Scholarship</h2>
+        <span>
+            Explore financial support opportunities for your education.
+        </span>
+    </div>
+
+    <!-- SEARCH AND FILTER -->
+
+    <div class="scholarship-search">
+
+        <input
+            type="text"
+            id="scholarshipSearch"
+            placeholder="Search scholarships..."
+        >
+
+        <select id="educationFilter">
+            <option value="all">All Education Levels</option>
+            <option value="school">School</option>
+            <option value="undergraduate">Undergraduate</option>
+            <option value="postgraduate">Postgraduate</option>
+        </select>
+
+        <button id="searchScholarships">
+            Search
+        </button>
+
+    </div>
+
+    <!-- SCHOLARSHIP CARDS -->
+
+    <div class="scholarship-container" id="scholarshipContainer">
+
+        <div class="scholarship-card"
+             data-level="undergraduate"
+             data-name="Merit Based Scholarship">
+
+            <span class="demo-label">DEMO LISTING</span>
+
+            <h3>Merit-Based Scholarship</h3>
+
+            <p>
+                Financial assistance for eligible students
+                with strong academic performance.
+            </p>
+
+            <div class="scholarship-info">
+                <span>🎓 Undergraduate</span>
+                <span>📅 Deadline: To be announced</span>
+            </div>
+
+            <button class="scholarship-details">
+                View Details
+            </button>
+
+        </div>
+
+
+        <div class="scholarship-card"
+             data-level="school"
+             data-name="School Education Support">
+
+            <span class="demo-label">DEMO LISTING</span>
+
+            <h3>School Education Support</h3>
+
+            <p>
+                Illustrative financial support opportunity
+                for eligible school students.
+            </p>
+
+            <div class="scholarship-info">
+                <span>🎓 School</span>
+                <span>📅 Deadline: To be announced</span>
+            </div>
+
+            <button class="scholarship-details">
+                View Details
+            </button>
+
+        </div>
+
+
+        <div class="scholarship-card"
+             data-level="postgraduate"
+             data-name="Higher Education Scholarship">
+
+            <span class="demo-label">DEMO LISTING</span>
+
+            <h3>Higher Education Scholarship</h3>
+
+            <p>
+                Illustrative funding opportunity for
+                students pursuing postgraduate studies.
+            </p>
+
+            <div class="scholarship-info">
+                <span>🎓 Postgraduate</span>
+                <span>📅 Deadline: To be announced</span>
+            </div>
+
+            <button class="scholarship-details">
+                View Details
+            </button>
+
+        </div>
+
+    </div>
+
+    <p id="noScholarships" class="no-results" hidden>
+        No matching scholarships found.
+    </p>
+
+    <p class="demo-notice">
+        Note: These are demonstration listings, not verified
+        or currently available scholarships.
+    </p>
+
+</section>
+
+<!-- =====================================
+     COLLEGE ADMISSION GUIDE
+===================================== -->
+
+<section class="admission-section" id="admissions">
+
+    <div class="section-heading">
+        <p>YOUR NEXT STEP STARTS HERE</p>
+        <h2>College Admission Guide</h2>
+        <span>
+            Understand admission procedures and prepare for your
+            educational journey with confidence.
+        </span>
+    </div>
+
+
+    <!-- ADMISSION SEARCH -->
+
+    <div class="admission-search">
+
+        <input
+            type="text"
+            id="admissionSearch"
+            placeholder="Search admission information..."
+        >
+
+        <select id="admissionLevel">
+            <option value="all">All Education Levels</option>
+            <option value="undergraduate">Undergraduate</option>
+            <option value="postgraduate">Postgraduate</option>
+        </select>
+
+    </div>
+
+
+    <!-- ADMISSION CARDS -->
+
+    <div class="admission-container">
+
+        <div class="admission-card"
+             data-level="undergraduate">
+
+            <div class="admission-icon">🎓</div>
+
+            <h3>Undergraduate Admissions</h3>
+
+            <p>
+                Explore the general admission process for
+                bachelor's degree programmes.
+            </p>
+
+            <ul>
+                <li>Check eligibility requirements.</li>
+                <li>Research colleges and courses.</li>
+                <li>Complete the application form.</li>
+                <li>Follow the college admission process.</li>
+            </ul>
+
+            <button class="admission-details">
+                View Admission Steps →
+            </button>
+
+        </div>
+
+
+        <div class="admission-card"
+             data-level="postgraduate">
+
+            <div class="admission-icon">📚</div>
+
+            <h3>Postgraduate Admissions</h3>
+
+            <p>
+                Understand the general admission process
+                for master's degree programmes.
+            </p>
+
+            <ul>
+                <li>Complete your bachelor's degree.</li>
+                <li>Check programme eligibility.</li>
+                <li>Prepare entrance exam requirements.</li>
+                <li>Submit your application.</li>
+            </ul>
+
+            <button class="admission-details">
+                View Admission Steps →
+            </button>
+
+        </div>
+
+
+        <div class="admission-card"
+             data-level="all">
+
+            <div class="admission-icon">📋</div>
+
+            <h3>Admission Preparation</h3>
+
+            <p>
+                Prepare yourself before applying to
+                your preferred educational institution.
+            </p>
+
+            <ul>
+                <li>Research available courses.</li>
+                <li>Check application deadlines.</li>
+                <li>Keep documents ready.</li>
+                <li>Verify official admission notices.</li>
+            </ul>
+
+            <button class="admission-details">
+                View Preparation Guide →
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- ADMISSION DOCUMENT CHECKLIST -->
+
+    <div class="document-section">
+
+        <div class="document-heading">
+            <p>BE ADMISSION READY</p>
+            <h2>Required Documents Checklist</h2>
+
+            <span>
+                Keep these commonly requested documents ready.
+                Actual requirements vary by institution and course.
+            </span>
+        </div>
+
+
+        <div class="document-checklist">
+
+            <label>
+                <input type="checkbox">
+                Class 10 Marksheet
+            </label>
+
+            <label>
+                <input type="checkbox">
+                Class 12 Marksheet
+            </label>
+
+            <label>
+                <input type="checkbox">
+                School Leaving Certificate
+            </label>
+
+            <label>
+                <input type="checkbox">
+                Transfer Certificate (if required)
+            </label>
+
+            <label>
+                <input type="checkbox">
+                Passport Size Photographs
+            </label>
+
+            <label>
+                <input type="checkbox">
+                Identity Proof
+            </label>
+
+            <label>
+                <input type="checkbox">
+                Caste Certificate (if applicable)
+            </label>
+
+            <label>
+                <input type="checkbox">
+                Income Certificate (if applicable)
+            </label>
+
+        </div>
+
+        <p class="document-note">
+            This is a general checklist, not a universal
+            requirement. Always verify the official college
+            document list.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- =====================================
+     AI NOTICE SIMPLIFIER
+===================================== -->
+
+<section class="notice-section" id="notice-simplifier">
+
+    <div class="section-heading">
+        <p>UNDERSTAND EVERY NOTICE</p>
+        <h2>AI Notice Simplifier</h2>
+        <span>
+            Convert complicated educational notices into
+            simple and easy-to-understand information.
+        </span>
+    </div>
+
+    <div class="notice-wrapper">
+
+        <!-- INPUT AREA -->
+
+        <div class="notice-input-card">
+
+            <div class="notice-card-heading">
+                <div class="notice-icon">📄</div>
+
+                <div>
+                    <h3>Paste Your College Notice</h3>
+                    <p>Enter the notice you want to understand.</p>
+                </div>
+            </div>
+
+            <textarea
+                id="noticeInput"
+                placeholder="Paste your college notice here..."
+                rows="10"
+            ></textarea>
+
+            <div class="notice-controls">
+
+                <div class="language-control">
+
+                    <label for="noticeLanguage">
+                        Output Language
+                    </label>
+
+                    <select id="noticeLanguage">
+
+                        <option value="English">English</option>
+                        <option value="Hindi">Hindi</option>
+                        <option value="Marathi">Marathi</option>
+
+                    </select>
+
+                </div>
+
+                <button id="simplifyNoticeBtn">
+                    ✨ Simplify Notice
+                </button>
+
+            </div>
+
+            <p id="noticeError" class="notice-error" hidden></p>
+
+        </div>
+
+
+        <!-- OUTPUT AREA -->
+
+        <div class="notice-output-card">
+
+            <div class="notice-card-heading">
+
+                <div class="notice-icon">🤖</div>
+
+                <div>
+                    <h3>Simplified Explanation</h3>
+                    <p>Your easy-to-understand notice summary.</p>
+                </div>
+
+            </div>
+
+            
+<div id="noticeOutput" class="notice-output">
+
+    <div class="notice-placeholder">
+        <div class="notice-placeholder-icon">✨</div>
+
+        <h3>Your simplified notice will appear here.</h3>
+
+        <p>
+            Paste a college notice and click
+            <strong>Simplify Notice</strong> to get started.
+        </p>
+
+        <div class="notice-placeholder-tip">
+            💡 Get important dates, eligibility and instructions
+            explained in simple language.
+        </div>
+    </div>
+
+</div>
+
+</div>
+
+</div>
+
+
+    <p class="notice-disclaimer">
+        Always verify important dates and instructions
+        with the original official college notice.
+    </p>
+
+</section>
+
+    
+<!-- AI STUDENT ASSISTANT SECTION -->
+<section class="assistant" id="assistant">
+
+    <div class="assistant-heading">
+        <p>SMARTER LEARNING STARTS HERE</p>
+        <h2>Meet Your AI Student Assistant 🤖</h2>
+        <span>
+            Ask questions about scholarships, college admissions,
+            documents and educational opportunities.
+        </span>
+    </div>
+
+    <div class="chat-container">
+
+        <div class="chat-header">
+            <div class="chat-avatar">🤖</div>
+            <div>
+               
+<h3 data-translate="chatTitle">EduBridge AI Assistant</h3>
+
+<span data-translate="chatSubtitle">
+    Here to help you learn and grow
+</span>
+</div>
+</div>
+
+<div id="chatMessages" class="chat-messages">
+    <div class="chat-message bot-message" data-translate="chatWelcome">
+        Hello! 👋 I'm your EduBridge AI Assistant.
+        Ask me anything about education, scholarships
+        or college admissions!
+    </div>
+</div>
+
+<form id="chatForm" class="chat-input-area">
+    <input
+        type="text"
+        id="chatInput"
+        data-translate-placeholder="chatPlaceholder"
+        placeholder="Ask your question here..."
+        required
+    >
+
+    <button
+        type="submit"
+        id="chatSendBtn"
+        data-translate="chatSend"
+    >
+        Send ➤
+    </button>
+</form>
+
+
+    </div>
+
+</section>
+
+
+    <!-- ABOUT SECTION -->
+    <section class="about" id="about">
+
+        <p>OUR MISSION</p>
+
+        <h2>
+            Making Education and Opportunities
+            Accessible to Every Student.
+        </h2>
+
+        <span>
+            EduBridge AI aims to reduce information gaps in education
+            by making important academic resources easier to find,
+            understand and access.
+        </span>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+        <h3>EduBridge <span>AI</span></h3>
+
+        <p>
+            Empowering students through technology and accessible education.
+        </p>
+
+        <p class="copyright">
+            © 2026 EduBridge AI. All Rights Reserved.
+        </p>
+    </footer>
+
+
+    <script src="script.js"></script>
+
+<!-- =====================================
+     EDUBRIDGE AI - STUDENT DASHBOARD
+===================================== -->
+
+<!-- =====================================
+     EDUBRIDGE AI - STUDENT PROFILE
+===================================== -->
+
+<section id="student-profile" class="student-profile">
+    <div class="profile-container">
+
+        <div class="profile-heading">
+            <span>STUDENT PROFILE</span>
+            <h2>Tell Us About Yourself</h2>
+            <p>Share your details to organise your educational journey.</p>
+        </div>
+
+        <form id="studentProfileForm">
+
+            <div class="profile-form-grid">
+
+                <div class="profile-field">
+                    <label for="studentName">Full Name</label>
+                    <input type="text" id="studentName" placeholder="Enter your full name" required>
+                </div>
+
+                <div class="profile-field">
+                    <label for="studentEmail">Email Address</label>
+                    <input type="email" id="studentEmail" placeholder="Enter your email" required>
+                </div>
+
+                <div class="profile-field">
+                    <label for="studentPhone">Phone Number</label>
+                    <input type="tel" id="studentPhone" placeholder="Enter your phone number">
+                </div>
+
+                <div class="profile-field">
+                    <label for="educationLevel">Current Education Level</label>
+                    <select id="educationLevel" required>
+                        <option value="">Select education level</option>
+                        <option>Class 10</option>
+                        <option>Class 12</option>
+                        <option>Undergraduate</option>
+                        <option>Postgraduate</option>
+                        <option>Other</option>
+                    </select>
+                </div>
+
+                <div class="profile-field">
+                    <label for="studentState">State</label>
+                    <input type="text" id="studentState" placeholder="Enter your state">
+                </div>
+
+                <div class="profile-field">
+                    <label for="studentCity">City</label>
+                    <input type="text" id="studentCity" placeholder="Enter your city">
+                </div>
+
+                <div class="profile-field full-width">
+                    <label for="studentCourse">Interested Course</label>
+                    <input type="text" id="studentCourse" placeholder="E.g. BSc Computer Science">
+                </div>
+
+            </div>
+
+            <button type="submit" class="profile-save-btn">
+                Save Profile
+            </button>
+
+            <p id="profileMessage" class="profile-message"></p>
+
+        </form>
+
+    </div>
+</section>
+
+<section id="student-dashboard" class="student-dashboard">
+
+    <div class="dashboard-container">
+
+        <div class="dashboard-header">
+            <div>
+                <span class="dashboard-label">STUDENT PORTAL</span>
+                <h2>Welcome to Your Dashboard! 👋</h2>
+                <p>Manage your educational journey in one place.</p>
+            </div>
+
+            <div class="dashboard-avatar">🎓</div>
+        </div>
+
+        <div class="dashboard-grid">
+
+            <div class="dashboard-card">
+                <div class="dashboard-icon">🎓</div>
+                <h3>Scholarships</h3>
+                <p>Explore scholarship opportunities for your education.</p>
+                <a href="#scholarships">Explore Scholarships →</a>
+            </div>
+
+            <div class="dashboard-card">
+                <div class="dashboard-icon">🏫</div>
+                <h3>College Admissions</h3>
+                <p>Find admission guidance and important procedures.</p>
+                <a href="#admission">View Admission Guide →</a>
+            </div>
+
+            <div class="dashboard-card">
+                <div class="dashboard-icon">📄</div>
+                <h3>Document Checklist</h3>
+                <p>Keep track of documents required for admission.</p>
+                <a href="#documents">Check Documents →</a>
+            </div>
+
+            <div class="dashboard-card">
+                <div class="dashboard-icon">🤖</div>
+                <h3>AI Notice Simplifier</h3>
+                <p>Understand complicated college notices easily.</p>
+                <a href="#notice-simplifier">Simplify Notice →</a>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<script src="integration.js"></script>
+</body>
+</html>
